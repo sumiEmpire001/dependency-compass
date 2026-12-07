@@ -1,0 +1,2 @@
+# C++ manifest hygiene companion
+Portable C++11 helper checks bounded package lists for basic package-name characters, duplicates, missing versions and simple numeric dotted exact pins. Python remains authoritative for JSON parsing, PEP 440 semantics and structured CLI output. The C++ version syntax is intentionally stricter and is not a PEP 440 parser; it does not query package indexes, advisories, signatures or transitive dependencies. Never interpret a clean result as a security audit.
